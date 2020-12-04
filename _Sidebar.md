@@ -2,8 +2,9 @@
 ### [Wiki Home](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki)
 
 1) ### Getting Started
-	* Creating your first client
-	* Launching the client via the engine
+	* Importing the Libary
+	* Creating your First Client
+	* Launching the Client via OPEX
 
 2) ### Command Line Interface
 	* Instruction, Switches & Parameters
