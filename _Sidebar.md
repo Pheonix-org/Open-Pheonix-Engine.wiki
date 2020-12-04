@@ -1,10 +1,10 @@
 ## Index
 ### [Wiki Home](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki)
 
-1) ### Getting Started
-	* Importing the Libary
-	* Creating your First Client
-	* Launching the Client via OPEX
+1) ### [Getting Started](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Getting-Started#getting-started)
+	* [Importing the Libary](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Getting-Started#importing-the-library)
+	* [Creating your First Client](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Getting-Started#creating-your-first-client)
+	* [Launching the Client via OPEX](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Getting-Started#launching-the-client-via-opex)
 
 2) ### Command Line Interface
 	* Instruction, Switches & Parameters
