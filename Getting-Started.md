@@ -1,6 +1,9 @@
 # Getting started
 
 ## Importing the library
+To start using OPEX, you first need to get a copy loaded into your project.
+
+
 1) Download the latest library JAR from the [Releases](https://github.com/Pheonix-org/Open-Pheonix-Engine/releases) page.
 2) Move the project to your project's library folder.
 3) Add the library to your Java, Kotlin or Scala project.
@@ -17,12 +20,12 @@
 		* 2) Select `Build Path > Add External Library`
 		* 3) Locate the Jar.
 
-OPEX should now be available in your project.
+OPEX should now be available in your project, and you're ready to start using it.
 
 
 ## Creating your First Client
 Now you have OPEX available in your project, it's time to create your client class.
-The client class is the crutial entry point for using the engine, and booting your game, OPEX Will not boot without one.
+The client class is the crutial entry point for using the engine, and booting your game. OPEX Will not boot without one.
 
 An OPEXGame client is simply a class that extends OPEXGame; Any class that extends OPEXGame is valid as a bootable game.
 
@@ -32,7 +35,7 @@ An OPEXGame client is simply a class that extends OPEXGame; Any class that exten
 >
 > At any time post boot, the booted game client instance can be found statically at ``OPEX.getGameSuper()``
 
-Note that this is likely to change in the near future ([Issue #12](https://github.com/Pheonix-org/Open-Pheonix-Engine/issues/12))
+> _nb_ : this is likely to change in the near future ([Issue #12](https://github.com/Pheonix-org/Open-Pheonix-Engine/issues/12))
 
 ```java
 public class myGame extends OPEXGame {
