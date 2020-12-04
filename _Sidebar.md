@@ -1,5 +1,5 @@
 ## Index
-### [Wiki Home](https://github.com/Shinkson47/Open-Pheonix-Engine/wiki)
+### [Wiki Home](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki)
 
 1) ### Getting Started
 	* Creating your first client
