@@ -35,7 +35,7 @@ An OPEXGame client is simply a class that extends OPEXGame; Any class that exten
 >
 > At any time post boot, the booted game client instance can be found statically at ``OPEX.getGameSuper()``
 
-> _nb_ : this is likely to change in the near future ([Issue #12](https://github.com/Pheonix-org/Open-Pheonix-Engine/issues/12))
+> _nb_ : the following is likely to change in the near future ([Issue #12](https://github.com/Pheonix-org/Open-Pheonix-Engine/issues/12))
 
 ```java
 public class myGame extends OPEXGame {
