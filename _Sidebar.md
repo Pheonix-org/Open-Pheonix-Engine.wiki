@@ -6,18 +6,21 @@
 	* [Creating your First Client](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Getting-Started#creating-your-first-client)
 	* [Launching the Client via OPEX](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Getting-Started#launching-the-client-via-opex)
 
-2) ### Command Line Interface
-	* Instruction, Switches & Parameters
-	* Listing all commands
-	* Viewing switches
-	* A Few Examples
-		* help
-		* list verbose
-		* console create
-		* pools
-		* reflect
-		* halt
+2) ### [Command Line Interface](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#command-line-interface)
+	* [General Format](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#general-format)
+	> * [DEFAULT switch](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#default-switch)
 
+	* [Useful Instructions](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#useful-instructions)
+	> * [help](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#help)
+	> * [list](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#list)
+
+	* [Creating your own instructions](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#creating-your-own-instructions)
+	> * [Loading the export](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#loading-the-export)
+	> * [Implementing switch functionality](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#implementing-switch-functionality)
+	> * [Reporting a successful action](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#reporting-a-successful-action)
+
+	* [INSTRUCTION_POOL](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#instruction_pool)
+	* [Serializing to disk](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#serializing-to-disk)
 3) ### Windows
 
 4) ### Pools
