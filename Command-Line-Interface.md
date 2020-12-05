@@ -150,14 +150,14 @@ OPEX Console contains a CLI utility which uses `javapoet` to allow you to easily
 [OPEXConsole] Ready for parameter [String] >>
 ```
 
-
+### Loading the export
 After refreshing the selected package in your IDE, you should see the instruction in there. 
 
 If you don't it's likely the path was not valid from the working directory, or the package name was not in line with your `src`'s root. Checking your disk to find where the file was exported should indicate what was incorrect.
 
 Once you have the instruction class in your project, restart your game and execute `list` in the console. You should already see your new instruction listed. However, at this stage it won't be too useful until you add some functionality in the code.
 
-
+### Implementing switch functionality
 Open the instruction class, you should find something that looks like this:
 ```
 public final class INSTengine extends Instruction {
@@ -191,6 +191,7 @@ The `args` parameter contains a list of parameters tokens that were parsed to th
 
 > _issue_ : Switches may soon be inherited using reflection, removing the need to add them to the constructor manually. ([Issue #17](https://github.com/Pheonix-org/Open-Pheonix-Engine/issues/17))
 
+### Reporting a successful action
 You'll notice that `doAction` also returns a primitive `boolean`. This is indicative of the success or failure of the action. Return true if the action was successful, false otherwise.
 
 It's possible to view the success reported by every switch executed in the console by using `reflect` to poke `com.shinkson47.opex.backend.runtime.console.Console.prefShowSuccess` to `true`, as shown.
