@@ -120,8 +120,9 @@ list verbose
 ...
 ...
 ```
+There are more instructions. Use `list` and `help` to investigate what's currently available to you, and how to use them.
 
-## Creating your own instruction
+## Creating your own instructions
 OPEX Console contains a CLI utility which uses `javapoet` to allow you to easily create boilerplates for new instructions. Simply execute `console create`, and follow the prompts to fill out the instruction's:
 1) name
 2) help string (Do not any parameters here!)
