@@ -75,7 +75,7 @@ Notice that `OPEXGame` provides the class with three notification interfaces:
 	* Notifies the client that the engine is shutting down, and the client should perform any shutdown invocations to clean up, and shutdown gracefully.
 
 ## Launching the Client via OPEX
-Now, to launch our class we can simplify the `main`, with the following requirements in mind:
+Now, to launch our class we can simply modify the `main`, with the following requirements in mind:
 
 * `new OPEX()` can throw an `OPEXStartFailure` exception.
 * We need an instance of our `myGame` class to hand off to the startup call which will be treated as the main client.
