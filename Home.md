@@ -4,3 +4,5 @@ _OPEX_ is a emerging gaming engine library for the Java Virtual Machine whose mi
 This incomplete wiki acts as the official documentation for the OPEX engine.
 Many wiki pages are either missing or not yet complete.
 
+### Current Project Status : In Pre-Release development
+Checkout the project boards for upcoming and in progress features.
