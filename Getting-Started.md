@@ -20,7 +20,7 @@ To start using OPEX, you first need to get a copy loaded into your project.
 		* 2) Select `Build Path > Add External Library`
 		* 3) Locate the Jar.
 
-OPEX should now be available in your project, and you're ready to start using it.
+OPEX should now be available in your project, and now you are ready to start using it.
 
 
 ## Creating your First Client
@@ -88,8 +88,8 @@ Now, to launch our class we can simply modify the `main`, with the following req
 	}
 ```
 
-Running this main gets us a valid engine startup, resulting in the splash screen displaying for a few seconds, before closing to make way for our game, and it gets booted!
+Running this main gets us a valid engine startup, resulting in the splash screen displaying for a few seconds, before closing to make way for your game to start up.
 
-At this point it may look like nothing much is happening since our class is empty, however a quick look at the console in our IDE will show us that the engine is indeed running and ready. For now, we can close it untill we've added someting exciting to our client.
+At this point it may look like nothing much is happening since our class is empty, however a quick look at the console in our IDE will show us that the engine is indeed running and ready. For now, we can close it until we've added something exciting to our client.
 
 > _nb_ : Within the console, the `engine halt` instruction will register a request to gracefully shutdown both the engine, and the client - as opposed to forcefully stopping via an IDE.
