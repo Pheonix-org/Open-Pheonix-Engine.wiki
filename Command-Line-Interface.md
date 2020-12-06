@@ -191,6 +191,67 @@ The `args` parameter contains a list of parameters tokens that were parsed to th
 
 > _issue_ : Switches may soon be inherited using reflection, removing the need to add them to the constructor manually. ([Issue #17](https://github.com/Pheonix-org/Open-Pheonix-Engine/issues/17))
 
+### Getting input
+
+When scripting switches, it's likely you'll come across a situation where you need to prompt the user for data.
+
+The console has standardised input prompting for the primitive types `boolean`, `int`, and `string`. Other data types, such as `long`, or `short` can be casted from these.
+
+Prompting for data is easy:
+```
+String name = Console.getParamString("What's the name of this thing?");
+int count = Console.getParamInt("How Many?");
+boolean accept = Console.getParamBool("Does this thing accept this?");
+boolean userIntent = Console.confirm("Are you sure you want to do this?");
+```
+It even supports dynamically choosing types at runtime:
+```
+Console.getSpecifiedValue("boolean", "What is the data?");
+```
+As an example, the above is used in the `reflect` command to poke primitive type fields by dynamically requesting the correct data type for the field being poked.
+
+There's no need to worry about validation, either; The console handles data it for you. It will continually prompt the user to try again if the data they enter is not valid for the type requested, until a valid input is recieved. These calls won't return until the user provides an input which is valid for the data type requested.
+
+> _nb_ : getParamBool is the only exception to this rule. `Boolean.valueOf` will evaluate any value that is not `true` to be `false`. The user can type any invalid input, and it will be interpreted as false.
+
+### Providing feedback
+
+The console has a dedicated method for writing to the console from within an instruction, `Console.instructionWrite`. For ease, there's a wrapper for this call within `Instruction`, so when scripting your switches you can simply use `write` instead. Both give the same result.
+
+```
+Console.instructionWrite("Hello!");
+write("Hello!");
+```
+result:
+```
+[OPEX] [CONSOLE] Hello!
+[OPEX] [CONSOLE] Hello!
+```
+
+If you wish to write multiple lines within one `write`, the `Console.NL_INDENTED` constant provides a correctly indented new line character. Using this will keep all of your lines withing a string uniformly aligned.
+
+To see this in action, let's take a look at `console`'s help string:
+
+```
+"Controls for OPEX's console." +
+Console.NL_INDENTED + "Use 'list' and 'help' to get started." +
+Console.NL_INDENTED + "To learn more about the console, visit:" +
+Console.NL_INDENTED + "https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface"
+
+```
+Which, when rendered in `help`, appears as such:
+
+```
+help console
+[OPEX] [CONSOLE] ======================= console instruction =======================
+				 console : Controls for OPEX's console.
+				 Use 'list' and 'help' to get started.
+				 To learn more about the console, visit:
+				 https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface
+```
+
+
+
 ### Reporting a successful action
 You'll notice that `doAction` also returns a primitive `boolean`. This is indicative of the success or failure of the action. Return true if the action was successful, false otherwise.
 
