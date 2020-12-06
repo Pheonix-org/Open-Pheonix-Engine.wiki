@@ -16,6 +16,8 @@
 
 	* [Creating your own instructions](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#creating-your-own-instructions)
 	> * [Loading the export](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#loading-the-export)
+	> * [Getting Input](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#getting-input)
+	> * [Providing feedback](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#providing-feedback)
 	> * [Implementing switch functionality](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#implementing-switch-functionality)
 	> * [Reporting a successful action](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#reporting-a-successful-action)
 
