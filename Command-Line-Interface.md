@@ -120,7 +120,48 @@ list verbose
 ...
 ...
 ```
-There are more instructions. Use `list` and `help` to investigate what's currently available to you, and how to use them.
+
+### `reflect`
+Possibly the most powerful instruction, reflect can view, `peek`, or edit, `poke` all accessible fields within the virtual machine.
+
+It's main use is viewing or changing a variable in your game when there's no other way to access it - without having to close or restart.
+
+#### Peeking
+Peeking can evaluate any object instance or value to the console as a string. 
+
+Learn about `java.lang.Object#toString` to better understand how objects are evaluated as strings.
+```
+reflect peek com.shinkson47.opex.backend.runtime.environment.OPEX GameSuper
+[OPEX] [CONSOLE] com.shinkson47.opex.backend.runtime.environment.OPEXPresentation@31141540
+```
+
+#### Poking
+
+Currently, poking is only supported on fields of type `String`, `Integer`, and `Boolean`.
+
+For comparisson, i'll start by `peek`ing at OPEX#isRunning.
+```
+reflect peek com.shinkson47.opex.backend.runtime.environment.OPEX isRunning
+[OPEX] [CONSOLE] true
+```
+Okay, It's true! Now i'll `poke` it to `false`.
+
+```
+reflect poke com.shinkson47.opex.backend.runtime.environment.OPEX isRunning
+[OPEXConsole] Param: value
+[OPEXConsole] Ready for parameter [Boolean] >>
+false
+```
+Now, to confirm, ill `peek` it once more.
+
+```
+reflect peek com.shinkson47.opex.backend.runtime.environment.OPEX isRunning
+[OPEX] [CONSOLE] false
+```
+Would you look at that. It's now false!
+
+There are many more instructions and uses for the console/
+Use `list` and `help` to investigate what's currently available to you, and how to use them.
 
 ## Creating your own instructions
 OPEX Console contains a CLI utility which uses `javapoet` to allow you to easily create boilerplates for new instructions. Simply execute `console create`, and follow the prompts to fill out the instruction's:
@@ -350,4 +391,4 @@ Generates
 > _pro tip_ You test this export by remove the instruction from the pool as shown above, and load it back up from disk using `console deserialize`. It should once again be usable.
 > 
 > _issue_ : This may be changed to happen automatically to test exports. 
->([Issue #17](https://github.com/Pheonix-org/Open-Pheonix-Engine/issues/17))
+>([Issue #17](https://github.com/Pheonix-org/Open-Pheonix-Engine/issues/17))\
