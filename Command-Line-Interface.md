@@ -51,10 +51,10 @@ Invoked simularly to the unix `man`, `help [instruction name]` will dump the hel
 ```
 help list
 [OPEX] [CONSOLE] ======================= list instruction =======================
-				 list : Lists all pooled instruction
-				 ======================= list's Switches =======================
-				 DEFAULT : as above.
-				 verbose : Prints help for every instruction.
+		list : Lists all pooled instruction
+		======================= list's Switches =======================
+		DEFAULT : as above.
+		verbose : Prints help for every instruction.
 ```
 ### Help String Parameter Format
 
@@ -108,21 +108,22 @@ list
 ```
 list verbose
 [OPEX] [CONSOLE] ======================= thread instruction =======================
-				 thread : Controls OPEX's thread manager
-				 ======================= thread's Switches =======================
-				 DEFAULT : Lists all threads controlled by OPEX
-				 kill : Kills a thread by name [name : String!]
+		thread : Controls OPEX's thread manager
+		======================= thread's Switches =======================
+		DEFAULT : Lists all threads controlled by OPEX
+		kill : Kills a thread by name [name : String!]
 				 
 [OPEX] [CONSOLE] ======================= clear instruction =======================
-				 clear : Writes 100 blank lines to the console
-				 ======================= clear's Switches =======================
-				 DEFAULT : as above.
+		 clear : Writes 100 blank lines to the console
+		 ======================= clear's Switches =======================
+		 DEFAULT : as above.
 ...
 ...
 ```
 
 ### `reflect`
-Possibly the most powerful instruction, reflect can view, `peek`, or edit, `poke` all accessible fields within the virtual machine.
+Possibly the most powerful instruction, reflect can view, `peek`, or edit, `poke`, all accessible fields within the virtual machine.
+Even fields that're private.
 
 It's main use is viewing or changing a variable in your game when there's no other way to access it - without having to close or restart.
 
