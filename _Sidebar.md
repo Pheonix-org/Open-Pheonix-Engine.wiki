@@ -13,7 +13,7 @@
 	* [Useful Instructions](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#useful-instructions)
 	> * [help](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#help)
 	> * [list](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#list)
-
+	> * [reflect](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#reflect)
 	* [Creating your own instructions](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#creating-your-own-instructions)
 	> * [Loading the export](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#loading-the-export)
 	> * [Getting Input](https://github.com/Pheonix-org/Open-Pheonix-Engine/wiki/Command-Line-Interface#getting-input)
