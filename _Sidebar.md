@@ -49,6 +49,9 @@
 	* Cascade detection
 		* Configurations
 
-8) ### Configuration
+8) ### Hooking
+	* Reflection hooking 
+
+9) ### Configuration
 
 9) ### Localization
